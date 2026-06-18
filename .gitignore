@@ -1,0 +1,40 @@
+# Visual Studio
+.vs/
+bin/
+obj/
+Debug/
+Release/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET
+*.dll
+*.exe
+*.pdb
+*.cache
+
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+
+# Backup files
+*~
+*.bak
+*.tmp
+
+# Logs
+*.log
+
+# VS Code
+.vscode/
+
+# Rider
+.idea/
